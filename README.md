@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="GitHub profile banner"/>
+</p>
 # ⚡ RASHMI KOTIHAL
 
 ### `</> Computer Science Engineer | Software Developer | AI Enthusiast`
