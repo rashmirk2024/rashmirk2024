@@ -1,140 +1,124 @@
-\<!-- PROFILE HEADER -->
+&#x20;\<div align="center">
 
-\<h1 align="center">RASHMI KOTIHAL\</h1>
+# RASHMI KOTIHAL
 
-\<h3 align="center">Ideas into reality. Code with curiosity.\</h3>
+### Ideas into reality. Code with curiosity.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/COMPUTER_SCIENCE-18122B?style=for-the-badge&labelColor=18122B&color=7C3AED](https://img.shields.io/badge/COMPUTER_SCIENCE-18122B?style=for-the-badge\&labelColor=18122B\&color=7C3AED)" />   \<img src="[https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-18122B?style=for-the-badge&labelColor=18122B&color=0891B2](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-18122B?style=for-the-badge\&labelColor=18122B\&color=0891B2)" />   \<img src="[https://img.shields.io/badge/DEVELOPMENT-18122B?style=for-the-badge&labelColor=18122B&color=2563EB](https://img.shields.io/badge/DEVELOPMENT-18122B?style=for-the-badge\&labelColor=18122B\&color=2563EB)" /> \</p>
+\<img src="[https://img.shields.io/badge/COMPUTER_SCIENCE-18122B?style=for-the-badge&labelColor=18122B&color=7C3AED](https://img.shields.io/badge/COMPUTER_SCIENCE-18122B?style=for-the-badge\&labelColor=18122B\&color=7C3AED)" />
+\<img src="[https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-18122B?style=for-the-badge&labelColor=18122B&color=0891B2](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-18122B?style=for-the-badge\&labelColor=18122B\&color=0891B2)" />
+\<img src="[https://img.shields.io/badge/DEVELOPMENT-18122B?style=for-the-badge&labelColor=18122B&color=2563EB](https://img.shields.io/badge/DEVELOPMENT-18122B?style=for-the-badge\&labelColor=18122B\&color=2563EB)" />
 
-\<p align="center">   \<i>Learning continuously · Building creatively · Improving consistently\</i> \</p>
+*Learning continuously · Building creatively · Improving consistently*
+
+\</div>
 
 ---
 
-## 01 — THE DEVELOPER
+## 01 / ABOUT ME
 
-I'm a third-year Computer Science and Engineering student interested in software development, artificial intelligence, and building practical applications.
+I'm a third-year Computer Science and Engineering student passionate about software development, artificial intelligence, and building practical applications.
 
 I enjoy exploring new technologies, experimenting with ideas, and turning concepts into working projects.
 
 ```python
 class Rashmi:
     role = "Computer Science Student"
-    interests = [
-        "Software Development",
-        "Artificial Intelligence",
-        "Automation",
-        "Problem Solving"
-    ]
-
-    philosophy = "Learn. Build. Improve."
+    focus = ["Development", "AI", "Problem Solving"]
+    mindset = "Learn. Build. Improve."
 ```
 
----
+## 02 / SELECTED PROJECTS
 
-## 02 — SELECTED WORK
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-\<details open> \<summary>\<b>01 / AI Mystery Room\</b> — Interactive AI investigation\</summary> \<br/>
+### ◈ AI Mystery Room
 
-An AI-powered mystery experience where users investigate generated stories, examine clues and evidence, and identify the culprit.
+An interactive AI mystery experience featuring generated stories, clues, evidence, and culprit investigation.
 
-**Tech:** `MERN Stack` `Gemini API` `AI`
+`MERN` `Gemini API`
 
-\</details>
+\</td>
+\<td width="50%" valign="top">
 
-\<details open>
-\<summary>\<b>02 / AI Vision Chatbot\</b> — Visual AI interaction\</summary>
-\<br/>
+### ◈ AI Vision Chatbot
 
-An image-focused chatbot project exploring AI-powered visual understanding and conversational interaction.
+Exploring AI-powered image understanding and conversational interaction.
 
-**Tech:** `AI` `Image Understanding`
+`AI` `Image Understanding`
 
-\</details>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-\<details open>
-\<summary>\<b>03 / AI Workflow & Automation\</b> — Intelligent workflows\</summary>
-\<br/>
+### ◈ AI Workflow & Automation
 
-An automation project combining workflow design with an interactive application to simplify repetitive tasks.
+Building automated workflows that connect tools and simplify repetitive tasks.
 
-**Tech:** `Make.com` `Python` `Streamlit`
+`Make.com` `Python` `Streamlit`
 
-\</details>
+\</td>
+\<td width="50%" valign="top">
 
-\<details open> \<summary>\<b>04 / Vision3D\</b> — Exploring 3D experiences\</summary> \<br/>
+### ◈ Vision3D
 
-Collaborating on an experience that explores transforming object photographs into interactive 3D models.
+Collaborating on an experience that transforms object photographs into interactive 3D models.
 
-**Tech:** `3D Reconstruction` `Computer Vision` `Web Development`
+[Explore project](https://github.com/Srujanmirji/Vision3D)
 
-[Explore Vision3D →](https://github.com/Srujanmirji/Vision3D)
+\</td>
+\</tr>
+\</table>
 
-\</details>
+## 03 / TECH STACK
 
----
+**LANGUAGES & DATABASES**
 
-## 03 — TECHNOLOGY MATRIX
-
-**PROGRAMMING & DATABASES**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" />
 
 **WEB DEVELOPMENT**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
 
 **AI & AUTOMATION**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,streamlit](https://skillicons.dev/icons?i=python,streamlit)" />   \<img src="[https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Make.com-6D4AFF?style=flat-square&logo=make&logoColor=white](https://img.shields.io/badge/Make.com-6D4AFF?style=flat-square\&logo=make\&logoColor=white)" /> \</p>
+\<img src="[https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Make.com-6D4AFF?style=flat-square&logo=make&logoColor=white](https://img.shields.io/badge/Make.com-6D4AFF?style=flat-square\&logo=make\&logoColor=white)" />
 
-**DEVELOPER ENVIRONMENT**
+**TOOLS**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
 
 **CURRENTLY EXPLORING**
 
 `JavaScript` · `React` · `Node.js` · `MongoDB`
 
----
+## 04 / CURRENT DIRECTION
 
-## 04 — CURRENT TRANSMISSION
-
-| AREA        | DIRECTION                          |
+| FOCUS       | DIRECTION                          |
 | :---------- | :--------------------------------- |
 | Programming | Strengthening coding fundamentals  |
 | Development | Building practical applications    |
 | AI          | Exploring intelligent applications |
 | Databases   | Improving SQL skills               |
-| Career      | Preparing for software internships |
+| Career      | Preparing for internships          |
 
----
+## 05 / GITHUB ACTIVITY
 
-## 05 — CONTRIBUTION ACTIVITY
+\<div align="center">
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rashmirk2024](https://github.com/rashmirk2024)">
-&#x20;   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rashmirk2024&bg_color=0d1117&color=a78bfa&line=06b6d4&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rashmirk2024\&bg_color=0d1117\&color=a78bfa\&line=06b6d4\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub contribution activity graph"/>
-&#x20; \</a>
-\</p>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rashmirk2024&bg_color=0d1117&color=a78bfa&line=06b6d4&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rashmirk2024\&bg_color=0d1117\&color=a78bfa\&line=06b6d4\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub activity graph" />
 
----
+\</div>
 
-## 06 — OPEN CHANNEL
+## 06 / CONNECT
 
-\<p align="center">   Interested in collaborating, building meaningful projects, and connecting with fellow developers. \</p>
+\<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/rashmirk2024](https://github.com/rashmirk2024)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<a href="[https://github.com/rashmirk2024](https://github.com/rashmirk2024)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
----
+*Turning curiosity into code, and ideas into reality.*
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/BUILT_WITH-CURIOSITY-18122B?style=flat-square&labelColor=18122B&color=7C3AED](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-18122B?style=flat-square\&labelColor=18122B\&color=7C3AED)" />
-&#x20; \<br/>\<br/>
-&#x20; \<i>Turning curiosity into code, and ideas into reality.\</i>
-\</p>
+\</div>
